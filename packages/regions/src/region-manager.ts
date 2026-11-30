@@ -1,4 +1,4 @@
-import {invariant} from '@uxland/utilities/invariant.js';
+import {invariant} from './utilities/invariant.js';
 import {IRegion} from './region.js';
 import {ViewDefinition} from './view-definition.js';
 

@@ -46,9 +46,6 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "web-test-runner"
   },
-  "dependencies": {
-    "@uxland/utilities": "^1.0.5"
-  },
   "peerDependencies": {
     "lit": "^3.0.0"
   },

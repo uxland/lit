@@ -85,8 +85,7 @@ export const loggable = dedupeMixin(
 );
 ```
 
-It shares its registry with `dedupeMixin` from `@uxland/utilities`, so mixins deduplicated with
-either one are recognised by both.
+It keeps its own registry: it no longer depends on `@uxland/utilities`.
 
 ## Migrating from 1.x
 

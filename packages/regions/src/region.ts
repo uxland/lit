@@ -1,4 +1,4 @@
-import {invariant} from '@uxland/utilities/invariant.js';
+import {invariant} from './utilities/invariant.js';
 import {adapterFactory} from './region-adapter-registry.js';
 import {IRegionManager} from './region-manager.js';
 import {validateView} from './validate-view.js';

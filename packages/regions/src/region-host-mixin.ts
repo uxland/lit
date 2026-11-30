@@ -1,6 +1,6 @@
-import {AsyncQueue} from '@uxland/browser-utilities/async/async-queue.js';
+import {AsyncQueue} from './utilities/async-queue.js';
 import {dedupeMixin} from '@uxland/lit-utilities';
-import type {Constructor} from '@uxland/utilities/dedupe-mixin.js';
+import type {Constructor} from '@uxland/lit-utilities';
 import type {LitElement} from 'lit';
 import {factory} from './adapters/multiple-active-adapter.js';
 import type {IRegion, RegionDefinition} from './region.js';
