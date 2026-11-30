@@ -359,6 +359,14 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## 2.0.1
+
+### Patch Changes
+
+- f1ecb9a: Drop `@uxland/utilities` and `@uxland/browser-utilities`, unmaintained since 2024. `regions` keeps its own `invariant` and `AsyncQueue`, and `lit-utilities` implements `dedupeMixin` and exports the `Constructor` type itself. The behaviour is the same, but `dedupeMixin` no longer shares its registry with the one in `@uxland/utilities`.
+- Updated dependencies [f1ecb9a]
+  - @uxland/lit-utilities@2.0.1
+
 ## 2.0.0
 
 ### Major Changes
