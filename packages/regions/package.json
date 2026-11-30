@@ -47,9 +47,7 @@
     "test": "web-test-runner"
   },
   "dependencies": {
-    "@uxland/browser-utilities": "^1.0.2",
-    "@uxland/lit-utilities": "workspace:^",
-    "@uxland/utilities": "^1.0.5"
+    "@uxland/lit-utilities": "workspace:^"
   },
   "peerDependencies": {
     "lit": "^3.0.0"

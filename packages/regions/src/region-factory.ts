@@ -1,4 +1,4 @@
-import {invariant} from '@uxland/utilities/invariant.js';
+import {invariant} from './utilities/invariant.js';
 import {Region, type RegionDefinition} from './region.js';
 import type {RegionAdapterRegistry} from './region-adapter-registry.js';
 import type {IRegionManager} from './region-manager.js';

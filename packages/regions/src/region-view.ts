@@ -1,5 +1,5 @@
 import {dedupeMixin, propertiesObserver} from '@uxland/lit-utilities';
-import {Constructor} from '@uxland/utilities/dedupe-mixin.js';
+import type {Constructor} from '@uxland/lit-utilities';
 import {LitElement} from 'lit';
 import {property} from 'lit/decorators.js';
 import {ViewDefinition} from './view-definition.js';

@@ -96,10 +96,6 @@ importers:
         version: 3.3.3
 
   packages/lit-utilities:
-    dependencies:
-      '@uxland/utilities':
-        specifier: ^1.0.5
-        version: 1.0.5
     devDependencies:
       lit:
         specifier: ^3.3.0
@@ -107,15 +103,9 @@ importers:
 
   packages/regions:
     dependencies:
-      '@uxland/browser-utilities':
-        specifier: ^1.0.2
-        version: 1.0.2
       '@uxland/lit-utilities':
         specifier: workspace:^
         version: link:../lit-utilities
-      '@uxland/utilities':
-        specifier: ^1.0.5
-        version: 1.0.5
     devDependencies:
       lit:
         specifier: ^3.3.0
